@@ -1,0 +1,9 @@
+google-adk[mcp]>=2.16,<3
+mcp>=2,<3
+litellm
+streamlit
+kubernetes
+google-cloud-container
+psutil
+httpx
+python-dotenv

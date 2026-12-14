@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*service-account*.json
+*key*.json
+*.pem
+
+# local data and logs
+.adk/
+logs/
+*.log
+*.db
+ui_sessions.json
+demo_state.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
